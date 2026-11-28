@@ -14,7 +14,7 @@
   <div class="max-w-3xl mx-auto px-2 mt-3 mb-20">
     <div class="flex justify-between items-center">
       <div class="flex items-center gap-2.5">
-        <img src="img/icon-180.png" alt="icon" width="32" height="32">
+        <img src="img/icon-180.png" alt="icon" width="35" height="35">
         <div class="text-2xl font-semibold">E2EE Chat</div>
       </div>
       <button id="theme-button" class="btn btn-sm btn-circle btn-ghost text-base-content/60 hover:text-base-content"
@@ -47,7 +47,15 @@
         </a>
       </li>
       <li class="mt-1">
-        Key derivation:
+        Key derivation (password):
+        <a href="https://cryptography.io/en/latest/hazmat/primitives/key-derivation-functions/#cryptography.hazmat.primitives.kdf.argon2.Argon2id"
+          class="link text-secondary link-hover" target="_blank"
+        >
+          Argon2id
+        </a>
+      </li>
+      <li class="mt-1">
+        Key derivation (shared key):
         <a href="https://cryptography.io/en/latest/hazmat/primitives/key-derivation-functions/#hkdf"
           class="link text-secondary link-hover" target="_blank"
         >
