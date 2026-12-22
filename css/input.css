@@ -2,22 +2,22 @@
 @plugin "daisyui";
 
 @font-face {
-  font-family: "Public Sans";
+  font-family: "Inter";
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url("../fonts/PublicSans-VF.ttf");
+  src: url("../fonts/InterVariable.woff2") format("woff2");
 }
 @font-face {
   font-family: "Roboto Mono";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("../fonts/RobotoMono-Regular.ttf");
+  src: url("../fonts/RobotoMono-Regular.woff2") format("woff2");
 }
 
 @theme {
-  --font-sans: "Public Sans", sans-serif;
+  --font-sans: "Inter", sans-serif;
   --font-mono: "Roboto Mono", monospace;
 }
 
@@ -89,4 +89,75 @@
   --border: 1px;
   --depth: 0;
   --noise: 0;
+}
+
+.icon {
+  @apply w-4.5 h-4.5 bg-base-content transition-colors ease-out duration-200;
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+}
+.icon-muted {
+  @apply bg-base-content/60;
+}
+.btn:hover .icon-hover {
+  @apply bg-base-content;
+}
+.icon-copy {
+  mask-image: url("../img/copy.svg");
+  -webkit-mask-image: url("../img/copy.svg");
+}
+.icon-check {
+  mask-image: url("../img/check.svg");
+  -webkit-mask-image: url("../img/check.svg");
+}
+.icon-sun {
+  mask-image: url("../img/sun.svg");
+  -webkit-mask-image: url("../img/sun.svg");
+}
+.icon-moon {
+  mask-image: url("../img/moon.svg");
+  -webkit-mask-image: url("../img/moon.svg");
+}
+.markdown h2 {
+  @apply text-2xl font-semibold mt-7 mb-4;
+}
+.markdown h3 {
+  @apply text-lg font-semibold mt-4 mb-4;
+}
+.markdown ul {
+  @apply list-disc ml-8;
+}
+.markdown ul li:not(:first-child) {
+  @apply mt-1;
+}
+.markdown code {
+  @apply bg-base-200 rounded px-1 py-px;
+}
+.markdown .code {
+  @apply bg-base-200/40 rounded-xl flex justify-between mb-4;
+}
+.markdown .code pre {
+  @apply p-4 overflow-auto;
+}
+.markdown .code button {
+  @apply btn btn-sm btn-square btn-ghost m-1.5;
+}
+.markdown .code .icon {
+  @apply bg-base-content/60 w-4 h-4;
+}
+.markdown .code .icon-check {
+  @apply bg-success!;
+}
+.markdown .code button:hover .icon {
+  @apply bg-base-content;
+}
+.markdown .code button:disabled {
+  @apply bg-transparent;
+}
+.markdown a {
+  @apply link text-secondary link-hover;
 }
