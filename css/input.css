@@ -9,16 +9,16 @@
   src: url("../fonts/InterVariable.woff2") format("woff2");
 }
 @font-face {
-  font-family: "Roboto Mono";
+  font-family: "JetBrainsMono";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("../fonts/RobotoMono-Regular.woff2") format("woff2");
+  src: url("../fonts/JetBrainsMono-Regular.woff2") format("woff2");
 }
 
 @theme {
   --font-sans: "Inter", sans-serif;
-  --font-mono: "Roboto Mono", monospace;
+  --font-mono: "JetBrainsMono", monospace;
 }
 
 @plugin "daisyui/theme" {
@@ -92,7 +92,7 @@
 }
 
 .icon {
-  @apply w-4.5 h-4.5 bg-base-content transition-colors ease-out duration-200;
+  @apply w-4 h-4 bg-base-content;
   mask-position: center;
   mask-size: contain;
   mask-repeat: no-repeat;
@@ -101,10 +101,7 @@
   -webkit-mask-repeat: no-repeat;
 }
 .icon-muted {
-  @apply bg-base-content/60;
-}
-.btn:hover .icon-hover {
-  @apply bg-base-content;
+  @apply bg-base-content/70;
 }
 .icon-copy {
   mask-image: url("../img/copy.svg");
@@ -123,19 +120,19 @@
   -webkit-mask-image: url("../img/moon.svg");
 }
 .markdown h2 {
-  @apply text-2xl font-semibold mt-7 mb-4;
+  @apply text-2xl font-semibold mt-7 mb-4 pb-1 border-b border-base-300/70;
 }
 .markdown h3 {
   @apply text-lg font-semibold mt-4 mb-4;
 }
 .markdown ul {
-  @apply list-disc ml-8;
+  @apply list-disc ml-7;
 }
 .markdown ul li:not(:first-child) {
   @apply mt-1;
 }
 .markdown code {
-  @apply bg-base-200 rounded px-1 py-px;
+  @apply bg-base-200 rounded px-1;
 }
 .markdown .code {
   @apply bg-base-200/40 rounded-xl flex justify-between mb-4;
@@ -147,13 +144,10 @@
   @apply btn btn-sm btn-square btn-ghost m-1.5;
 }
 .markdown .code .icon {
-  @apply bg-base-content/60 w-4 h-4;
+  @apply bg-base-content/70;
 }
 .markdown .code .icon-check {
   @apply bg-success!;
-}
-.markdown .code button:hover .icon {
-  @apply bg-base-content;
 }
 .markdown .code button:disabled {
   @apply bg-transparent;
